@@ -5,8 +5,7 @@ I am a **B.Math (Hons.)** student at the **Indian Statistical Institute (ISI)** 
 ### 🚀 What I'm Up To
 *   🏆 Solving problems on Project Euler and Codeforces.
 *   🔬 learning quant and doing some trading
-*   🎯 I’ll happily poke at anything interesting - probability, random math coding problems, ML experiments
-*   
+*   🎯 I’ll happily poke at anything interesting - probability, random math coding problems, ML experiments  
 
 ### 💻 Tech Stack & Tools
 *   **Languages:** Python, R, SQL
